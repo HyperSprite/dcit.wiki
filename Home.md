@@ -3,6 +3,7 @@
 
 ----------
 
+###See the side bar for installation steps.
+More help can be found in the application. Use the Nav DCIT drop down and click on Help.
 
-###DCIT is a Data Center Information Tracking application. 
-I designed it to work the way my team does and to make keeping the inventory up to date useful to the people doing the work.
+
