@@ -159,16 +159,19 @@
  -  Changed default form action. Now Equipment SN, Location and MAC address do not auto submit with the bar code reader. 
         MAC addresses are automatically parsed to include “:” and can be inserted or searched as 0123456789Ab, 01-23-45-67-89-Ab or 01:23:45:67:89:AB. Upper and lower case are supported but on save, all letters will be saved as uppercase.
  -  Fixed the Port Configs so they no longer have a leading 0 for ports below 10.
-        See example here [con-loc01-103c-01](endpoint/con-loc01-103c-01) in the sample site.
+        See example here  [con-ny01-aa04-01](https://dcit.hypersprite.com/endpoint/con-ny01-aa04-01) in the sample site.
 ####v0.1.05
  - Added ILOM config for Oracle x4-2 Equipment. To make this work:
         1.  You need to pick NetMgmt as the port type.
         2.  Use “ilom” for the port name so it appends it to the host name in the config
- - Here is an example of a System with a ilom config [webfront1001](system/webfront1001)
+ - Here is an example of a System with a ilom config [sf01-db1020](https://dcit.hypersprite.com/system/sf01-db1020)
 ####v0.1.04
- - Added console ports on the endpoint page. This is similar to the previous Google App Script Report but much faster. See example here [con-loc01-102c-01](endpoint/con-loc01-102c-01) in the sample site.
+ - Added console ports on the endpoint page. This is similar to the previous Google App Script Report but much faster. See example here [con-ny01-aa04-01](https://dcit.hypersprite.com/endpoint/con-ny01-aa04-01) in the sample site.
  - Fixed the system-e0 mac address in the port config on the system page
 ####v0.1.03
  - Added AJAX lookup of EndPoint Systems, Rack Locations and Equipment SN on System edit page. This improved loading time dramatically over previous lookups.
 ####v0.1.02
  - DCIT goes live for the first time in production
+
+
+
