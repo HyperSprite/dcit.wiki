@@ -1,3 +1,7 @@
+####v0.2.27
+
+ - Moved version to About page with link to Git Hub Wiki - Change Log
+
 ####v0.2.26
 
  - Added EOL search in Search Options
