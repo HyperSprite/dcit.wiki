@@ -1,5 +1,4 @@
 
-##DCIT Data Model
 DCIT uses Mongoose ODM (Object Data Model). Here is a diagram of the collections and how they work together.
 
 ![Image of collection flow blocks](https://raw.githubusercontent.com/HyperSprite/dcit-test-data/master/assets/dcit-model-overview.png)
