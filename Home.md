@@ -1,11 +1,11 @@
-#Welcome to the DCIT wiki.
+# Welcome to the DCIT wiki.
 
 
 ----------
 
-###See the side bar for installation steps.
+### See the side bar for installation steps.
 
-###More resources:
+### More resources:
 
  - [Slack channel](https://hypersprite.slack.com/messages/dcit) - Want to ask questions?
  - [File Bugs](https://github.com/HyperSprite/dcit/issues) - Find something broken?
